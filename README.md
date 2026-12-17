@@ -1,6 +1,6 @@
 # Developer Burnout Prediction
 
-Predicting developer stress level from a 7,000-row survey dataset.
+Predicting developer stress level from a 7,000-row simulated dataset
 
 ## What's inside
 burnout_prediction.ipynb — EDA, missing values, outlier detection, encoding, scaling, and a comparison of several models.
@@ -15,7 +15,7 @@ Download and unzip the dataset, then save the CSV in the same folder as the note
  
  ![Stress distribution](./burnout-stress-distribution.png)
  
- Distribution of stress level across the 7,000 survey responses.
+Distribution of stress levels across 7,000 simulated records.
 
 ![Correlation heatmap](./burnout-correlation.png)
 
